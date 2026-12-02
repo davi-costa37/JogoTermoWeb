@@ -1,0 +1,2 @@
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\ExecutavelPronto\Termo.pdb
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\ExecutavelPronto\Termo.exe

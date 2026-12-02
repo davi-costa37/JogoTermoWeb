@@ -1,0 +1,16 @@
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\bin\Debug\net8.0-windows\Termo.exe
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\bin\Debug\net8.0-windows\Termo.deps.json
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\bin\Debug\net8.0-windows\Termo.runtimeconfig.json
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\bin\Debug\net8.0-windows\Termo.runtimeconfig.dev.json
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\bin\Debug\net8.0-windows\Termo.dll
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\bin\Debug\net8.0-windows\Termo.pdb
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\TermoCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\TermoCSharp.AssemblyInfoInputs.cache
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\TermoCSharp.AssemblyInfo.cs
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\TermoCSharp.csproj.CoreCompileInputs.cache
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\Termo.dll
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\refint\Termo.dll
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\Termo.pdb
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\TermoCSharp.genruntimeconfig.cache
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\ref\Termo.dll
+C:\Users\Davi\Downloads\TermoCSharp\TermoCSharp\obj\Debug\net8.0-windows\TermoCSh.FA147C37.Up2Date
